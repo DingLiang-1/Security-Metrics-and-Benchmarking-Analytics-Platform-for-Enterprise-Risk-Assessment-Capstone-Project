@@ -3,7 +3,6 @@
 import { Row, Col } from "antd";
 import MetricGraph from "@/features/metric-calculator/components/MetricGraph";
 import PeerComparisonTable from "@/features/metric-calculator/components/PeerComparisonTable";
-import useSummary from "@/features/vulnerability-asset-summary/hooks/useSummary";
 import VulnerabilitySummaryCard from "@/features/vulnerability-asset-summary/components/VulnerabilitySummaryCard";
 import TopAssetsAtRiskCard from "@/features/vulnerability-asset-summary/components/TopAssetsAtRiskCard";
 import SecurityScoreCard from "@/features/security-score/components/SecurityScoreCard";
@@ -24,9 +23,6 @@ export default function DashboardPage() {
     const { openGlobalAlert } = useGlobalAlert();
     const { openGlobalLoadingSpinner, closeGlobalLoadingSpinner } = useGlobalLoading();
 
-    // backend infers user from JWT, so no userId param needed
-    const { summary, assets, loading, setFetchNewCalculation} = useSummary({ limit: 5 });
-
     return (
         <div style={{ padding: 8 }}>
             <Row className="rowTop" gutter={[16, 16]}>
@@ -45,11 +41,11 @@ export default function DashboardPage() {
                 </Col>
 
                 <Col xs={24} xl={8}>
-                    <VulnerabilitySummaryCard data={summary} loading={loading} setFetchNewCalculation = {setFetchNewCalculation}/>
+                    <VulnerabilitySummaryCard/>
                 </Col>
 
                 <Col xs={24} xl={8}>
-                    <TopAssetsAtRiskCard data={assets} loading={loading} setFetchNewCalculation = {setFetchNewCalculation} />
+                    <TopAssetsAtRiskCard/>
                 </Col>
             </Row>
         </div>
