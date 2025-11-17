@@ -1,0 +1,59 @@
+component_id,asset_id,vendor,product_name,version
+C101,A01,NGINX,NGINX Plus,R28
+C102,A01,Let's Encrypt / Internal CA,TLS Termination / mTLS Proxy,1.21
+C103,A01,ModSecurity,ModSecurity WAF Module,3.0.10
+C104,A02,F5,BIG-IP Advanced WAF,17.1.0
+C105,A02,Kong Inc.,Kong API Gateway,3.6.0
+C106,A03,SWIFT Alliance Gateway,SWIFT Interface Adapter,7.4
+C107,A03,RHEL OpenSSL stack,OpenSSL TLS stack,1.1.1k
+C108,A04,Kong Inc.,Kong API Gateway (Partner),3.5.1
+C109,A04,OAuth 2.0 AS,Partner OAuth Service,2025.07
+C110,A05,Containerised Service,retail-payments-service,v2.14.3
+C111,A05,Envoy,Envoy Sidecar Proxy,1.31.0
+C112,A05,Fluent Bit,Log Forwarder,2.2.0
+C113,A06,Python Runtime,fraud-scorer-model,1.9.0
+C114,A06,NVIDIA,CUDA Driver,12.2.0
+C115,A07,Java Spring Boot,customer-profile-service,3.2.1
+C116,A07,PostgreSQL JDBC Driver,pgjdbc,42.6.0
+C117,A08,Keycloak,Keycloak IdP,22.0.5
+C118,A08,TOTP Service,mfa-totp-service,1.4.2
+C119,A08,Redis Client,redis-py,5.0.1
+C120,A09,Oracle,Oracle Database Enterprise Edition,"12c 12.2.0.1"
+C121,A09,PL/SQL Package,core-ledger-schema,2025.06
+C122,A10,Java Batch Engine,payments-posting-batch,v5.9.2
+C123,A10,Oracle,Oracle Database Client,12.2.0.1
+C124,A11,IBM,z/OS Connect,3.0.56
+C125,A12,Oracle,Oracle Exadata DB,"19c 19.21"
+C126,A12,Informatica,ETL Pipeline,10.5.2
+C127,A13,MongoDB,MongoDB Enterprise,5.0.24
+C128,A13,Kafka,Apache Kafka Broker,3.6.1
+C129,A14,Redis,Redis (ElastiCache),6.2.14
+C130,A15,Python Runtime,quant-pricing-engine,4.3.1
+C131,A15,gRPC Server,grpc-python-server,1.62.0
+C132,A16,Microsoft,Remote Desktop Services,10.0.20348
+C133,A16,Bloomberg API Connector,market-data-adapter,2.7.4
+C134,A17,Microsoft,Teller Frontend App,11.4.2
+C135,A17,Microsoft Edge,Edge Browser,124.0.2478.80
+C136,A18,OpenSSH,OpenSSH Server,9.6p1
+C137,A18,CyberArk,PSM Connector,13.1
+C138,A19,Elastic,Elasticsearch,8.13.2
+C139,A19,Elastic,Kibana,8.13.2
+C140,A20,CyberArk,Digital Vault,13.1
+C141,A21,Microsoft,Active Directory Certificate Services,10.0.17763
+C142,A22,CrowdStrike,Falcon EDR Console,7.22
+C143,A23,Veeam,Veeam Backup & Replication,12.1
+C144,A24,Prometheus,Prometheus Server,2.54.0
+C145,A24,Grafana Labs,Grafana,10.4.1
+C146,A25,Istio,Istio IngressGateway,1.21.0
+C147,A25,Envoy,Envoy Proxy,1.31.0
+C148,A26,GitLab,GitLab Runner,16.9.1
+C149,A26,HashiCorp,Terraform CLI,1.8.5
+C150,A27,HashiCorp,Vault,1.15.3
+C151,A28,Envoy,Rate Limiter Filter,1.31.0
+C152,A29,Python Runtime,aml-detection-engine,2.2.0
+C153,A29,Spark,Apache Spark,3.5.1
+C154,A30,Microsoft,Active Directory Domain Services,10.0.17763
+C155,A30,Microsoft,LDAP / Kerberos KDC,10.0.17763
+C156,A31,Proofpoint,Email Security Gateway,9.1.2
+C157,A31,ClamAV,ClamAV Scanner,1.2.2
+C158,A32,Windows Print Spooler,Print Spooler Service,10.0.14393

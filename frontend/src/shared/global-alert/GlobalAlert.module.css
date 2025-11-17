@@ -1,0 +1,126 @@
+.customAlertModal .ant-modal-content {
+  border-radius: 12px;
+  height: 500px;
+  display: flex;
+}
+
+.customAlertContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  color: #000;
+  height: 100%;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.alertHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customAlertTitle {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.customAlertDescription {
+  flex: 1;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  padding: 10px;
+  border-radius: 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  height : 300px;
+}
+
+.customAlertDescription::-webkit-scrollbar {
+  width: 6px;
+}
+
+.customAlertDescription::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.customAlertButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.alertBtn {
+  font-weight: 600;
+  border-radius: 7px;
+  height: 35px;
+  width: 80px;
+  transition: all 0.2s ease;
+}
+
+/* Cancel: white with red outline/text */
+.cancelBtn {
+  background-color: #ffffff;
+  color: #ff4d4f;
+  border: 1px solid #ff4d4f;
+}
+
+.cancelBtn:hover {
+  background-color: #fff5f5 !important;
+  color: #ff4d4f !important;
+  border: 1px solid #ff4d4f !important;
+}
+
+/* Continue: white with blue outline/text */
+.continueBtn {
+  background-color: #ffffff;
+  color: #1677ff;
+  border: 1px solid #1677ff;
+}
+
+.continueBtn:hover {
+  background-color: #f0f5ff !important;
+  color: #1677ff !important;
+  border: 1px solid #1677ff !important;
+}
+
+/* Type-based description backgrounds (not full-modal background) */
+.info .customAlertDescription {
+  background-color: #e6f1ff;
+}
+
+.success .customAlertDescription {
+  background-color: #e8f9f0;
+}
+
+.warning .customAlertDescription {
+  background-color: #fff6e6;
+}
+
+.error .customAlertDescription {
+  background-color: #ffeaea;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.successIcon {
+  color: #00b96b;
+}
+
+.infoIcon {
+  color: #1677ff;
+}
+
+.warningIcon {
+  color: #faad14;
+}
+
+.errorIcon {
+  color: #ff4d4f;
+}

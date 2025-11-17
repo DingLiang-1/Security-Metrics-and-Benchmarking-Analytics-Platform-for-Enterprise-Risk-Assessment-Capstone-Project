@@ -1,0 +1,15 @@
+/* Table obeys container and can shrink */
+.peerTable .ant-table,
+.peerTable .ant-table-container,
+.peerTable .ant-table-content,
+.peerTable table { width: 100%; min-width: 0; }
+
+/* Metric column: wrap and take remaining space */
+.peerTable .metricCol { white-space: normal !important; word-break: break-word; }
+
+/* Numeric columns: minimal width, stay on one line; grow only as needed */
+.peerTable .numCol { white-space: nowrap; width: 1%; } /* 1% = bias to minimal size in fixed layout */
+
+/* Optional: nicer alignment when Metric wraps */
+.peerTable .ant-table-thead > tr > th,
+.peerTable .ant-table-tbody > tr > td { vertical-align: top; }

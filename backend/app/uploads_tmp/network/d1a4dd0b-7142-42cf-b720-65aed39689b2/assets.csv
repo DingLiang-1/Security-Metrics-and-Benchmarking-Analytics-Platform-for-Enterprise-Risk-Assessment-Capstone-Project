@@ -1,0 +1,33 @@
+asset_id,asset_type,host,host_id,operating_system,ip_address,mac_address,patch_level,running_services,zone,owner,business_service,business_criticality
+A01,Web Reverse Proxy Cluster,Internet Edge GW VM,H01,Oracle Linux 8.8,10.10.0.10,00:16:3e:10:00:0a,"latest ol8 errata Jul-2025","C101,C102,C103",INTERNET_DMZ,Edge Platform Squad,Retail Banking Web,2
+A02,External WAF / API Gateway,Internet Edge GW VM,H01,Oracle Linux 8.8,10.10.0.11,00:16:3e:10:00:0b,ol8-2025-07,"C104,C105",INTERNET_DMZ,Cyber Defense,Internet Banking Login/API,2
+A03,SWIFT / Payment Switch Gateway,SWIFT GW Appliance,H02,Hardened BSD appliance,172.16.10.5,00:aa:bb:10:00:01,firmware 4.3.2,"C106,C107",PARTNER_DMZ,Payments Connectivity Team,Interbank Transfers / SWIFT,6
+A04,Partner API Gateway,Partner Edge VM,H03,RHEL 9.2,172.16.20.10,00:16:3e:20:00:0a,RHSA-2025:2411 applied,"C108,C109",PARTNER_DMZ,Corporate Channels,Corporate Treasury APIs,4
+A05,Retail Payments API Service,App Node 1 (ECS/EKS Worker),H04,Amazon Linux 2 (ECS optimized),10.20.1.21,02:42:ac:20:01:21,kernel 5.10.219,"C110,C111,C112",APP_ZONE,Payments App Squad,Retail Payments API,5
+A06,Fraud Analytics Scoring Service,App Node 2 (ECS/EKS Worker w/ GPU),H04,Amazon Linux 2,10.20.1.22,02:42:ac:20:01:22,cuda driver 12.2,"C113,C114",APP_ZONE,Fraud & Risk Analytics,Fraud Scoring,5
+A07,Customer Profile Service,App Node 3 (Private Cloud VM),H05,Oracle Linux 8.8,10.20.2.15,00:16:3e:20:02:0f,ol8 July-2025,"C115,C116",APP_ZONE,Customer Domain Squad,Customer 360,4
+A08,AuthN / MFA Service,App Node 4 (Private Cloud VM),H05,Oracle Linux 8.8,10.20.2.16,00:16:3e:20:02:10,ol8 July-2025,"C117,C118,C119",APP_ZONE,Identity/IAM Squad,Login & MFA,6
+A09,Core Banking Ledger DB,Core Banking VM Cluster,H06,Oracle Linux 7.9,10.30.1.10,00:16:3e:30:01:0a,OL7 Jul-2024 (lag),"C120,C121",CORE_BANKING_ZONE,Core Banking Platform,Core Ledger,6
+A10,Payments Posting Engine,Core Banking VM Cluster,H06,Oracle Linux 7.9,10.30.1.11,00:16:3e:30:01:0b,OL7 Jul-2024 (lag),"C122,C123",CORE_BANKING_ZONE,Payments Core Squad,Payments Settlement,6
+A11,Mainframe Integration Adapter,Core Banking Mainframe Adapter LPAR,H07,z/OS 2.4,10.30.2.5,00:mf:30:02:05,RSU 2307,"C124",CORE_BANKING_ZONE,Core Banking Platform,Core Ledger Bridge,6
+A12,Customer Master DB,Data Warehouse Node 1,H08,Oracle Linux 8.6,10.40.1.30,00:16:3e:40:01:1e,July-2025 CPU patch,"C125,C126",DATA_ZONE,Data Platform,Customer 360 Analytics,5
+A13,Fraud Events DB (NoSQL),Data Warehouse Node 2,H08,Oracle Linux 8.6,10.40.1.31,00:16:3e:40:01:1f,July-2025 CPU patch,"C127,C128",DATA_ZONE,Fraud & Risk Analytics,Fraud Scoring,5
+A14,Redis/ElastiCache Job Queue,AWS ECS Cache Cluster,H04,Amazon Linux 2,10.40.2.50,02:42:ac:40:02:50,redis6.2.14-2025-07,"C129",DATA_ZONE,Quant Pricing Squad,QPE Job Queue,4
+A15,Pricing Engine Microservice,App Node 2 (ECS/EKS Worker w/ GPU),H04,Amazon Linux 2,10.20.1.22,02:42:ac:20:01:22,cuda driver 12.2,"C130,C131",APP_ZONE,Quant Pricing Squad,Quant Pricing Engine,5
+A16,Trader Workbench VDI,VDI Host Cluster Win,H09,Windows Server 2022,10.50.1.10,00:50:1a:01:0a:10,KB5036892,"C132,C133",USER_ZONE,Markets IT,Trading Operations,4
+A17,Branch Teller Workstation Pool,Branch EUC VLAN,H10,Windows 10 Enterprise 22H2,10.60.5.0/24,00:60:5a:00:00:01,KB5036980,"C134,C135",USER_ZONE,Branch IT Ops,Branch Teller Ops,5
+A18,Secure Bastion / Jump Host,Mgmt Bastion VM,H05,RHEL 9.2,10.70.0.10,00:16:3e:70:00:0a,RHSA-2025:2411,"C136,C137",MGMT_ZONE,Infrastructure Platform,Privileged Admin Access,6
+A19,Centralised Logging / SIEM,SOC Analytics Node,H05,RHEL 9.2,10.70.0.20,00:16:3e:70:00:14,RHSA-2025:2411,"C138,C139",SECURITY_ZONE,Cyber Defense,Security Monitoring,5
+A20,PAM Vault Appliance,PAM Appliance,H02,Hardened Linux Appliance,10.70.0.30,00:aa:bb:70:00:01,firmware 5.4.1,"C140",SECURITY_ZONE,Cyber Defense,Privileged Access Mgmt,6
+A21,Internal PKI / CA,Security Services VM,H05,Windows Server 2019 Core,10.70.0.40,00:50:1a:70:00:28,KB5034123,"C141",SECURITY_ZONE,Identity/IAM Squad,Certificate Issuance/mTLS,6
+A22,EDR / AV Mgmt Console,SOC Analytics Node,H05,RHEL 9.2,10.70.0.21,00:16:3e:70:00:15,RHSA-2025:2411,"C142",SECURITY_ZONE,Cyber Defense,Endpoint Security Control,4
+A23,Backup & DR Orchestrator,Backup/DR VM,H05,RHEL 8.9,10.80.0.10,00:16:3e:80:00:0a,RHSA-2025:1802,"C143",MGMT_ZONE,Infra Resilience,Backup & Recovery,5
+A24,Metrics / Monitoring Stack,Observability Node,H05,RHEL 9.2,10.80.0.20,00:16:3e:80:00:14,RHSA-2025:2411,"C144,C145",MGMT_ZONE,SRE / Platform Ops,Infra Monitoring,4
+A25,Internal Service Mesh Ingress,App Node 1,H04,Amazon Linux 2,10.20.1.21,02:42:ac:20:01:21,istio 1.21.0,"C146,C147",APP_ZONE,Platform Engineering,Zero-Trust East-West,4
+A26,Developer CI/CD Runner,Dev Tooling VM,H05,Ubuntu 22.04 LTS,10.90.0.15,00:16:3e:90:00:0f,ubuntu-security-updates-2025-07,"C148,C149",MGMT_ZONE,Developer Platform,Tech Marketplace CI/CD,3
+A27,Secrets Mgmt / Vault,DevSec Platform VM,H05,Ubuntu 22.04 LTS,10.90.0.16,00:16:3e:90:00:10,ubuntu-2025-07,"C150",MGMT_ZONE,Developer Platform,Secret Distribution,5
+A28,API Rate Limiter / Throttle,Internet Edge GW VM,H01,Oracle Linux 8.8,10.10.0.12,00:16:3e:10:00:0c,ol8-2025-07,"C151",INTERNET_DMZ,Edge Platform Squad,Traffic Mgmt,2
+A29,AML Analytics Engine,Data Warehouse Node 3,H08,Oracle Linux 8.6,10.40.1.32,00:16:3e:40:01:20,July-2025 CPU patch,"C152,C153",DATA_ZONE,Compliance / AML,Anti-Money Laundering,5
+A30,HR / Identity Directory,Internal AD DS,H05,Windows Server 2019,10.90.0.30,00:50:1a:90:00:1e,KB5034123,"C154,C155",SECURITY_ZONE,Identity/IAM Squad,Workforce Identity,4
+A31,Email Security Gateway,SWIFT GW Appliance,H02,Hardened BSD appliance,172.16.10.6,00:aa:bb:10:00:02,firmware 3.9.4,"C156,C157",PARTNER_DMZ,Cyber Defense,Email Threat Filtering,3
+A32,Branch Print Server,Branch EUC VLAN,H10,Windows Server 2016,10.60.5.10,00:60:5a:00:00:02,KB5030211 (lagging),"C158",USER_ZONE,Branch IT Ops,Branch Ops Support,3

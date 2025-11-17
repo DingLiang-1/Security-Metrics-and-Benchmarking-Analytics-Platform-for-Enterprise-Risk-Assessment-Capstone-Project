@@ -1,0 +1,33 @@
+asset_id,asset_type,host,operating_system,ip_address,mac_address,patch_level,running_services,zone,owner,business_service,criticality
+A01,Web Gateway (Nginx),esxi-01,RHEL 9,10.10.10.11,00:50:56:aa:00:01,nginx-1.18.0-6.el9,"C101,C102,C103",Internet/DMZ,Platform Eng (Edge),Retail Internet Banking,9
+A02,WAF,esxi-01,PAN-OS VM-Series,10.10.10.12,00:50:56:aa:00:02,PAN-OS 10.2.6,C104,DMZ,Cyber SecOps,Retail Internet Banking,10
+A03,API Gateway,k8s-node-1,Ubuntu 22.04,10.10.20.21,00:16:3e:01:00:01,kong-3.4,"C105,C147,C106",DMZ/App,Platform Eng (API),Retail Payments API,9
+A04,Auth Service,k8s-node-2,Ubuntu 22.04,10.10.20.22,00:16:3e:01:00:02,openssl-1.1.1w,"C107,C108",App,IAM,Customer AuthN/Z,10
+A05,Retail Payments App,k8s-node-3,Ubuntu 22.04,10.10.20.23,00:16:3e:01:00:03,openjdk-17.0.10,"C109,C110,C111,C148",App,Retail Tech,Retail Payments,10
+A06,Core Banking App,win-sql-clus-1,Windows Server 2022,10.10.30.31,00:15:5d:01:00:01,KB5035857,"C112,C113,C155",App,Core Banking,Core Banking,10
+A07,Core Banking DB,win-sql-clus-2,Windows Server 2022,10.10.40.41,00:15:5d:01:00:02,SQL Server 2019 CU26,C114,Data,DBA,Core Banking,10
+A08,Fraud Analytics (Kafka),oshift-master-1,RHEL 9 (OpenShift),10.10.50.51,52:54:00:01:00:01,"kafka-3.6 / ocp-4.15","C115,C116,C117,C150",Analytics,Data Platform,Fraud Analytics,8
+A09,Fraud Analytics (Spark),oshift-master-1,RHEL 9 (OpenShift),10.10.50.52,52:54:00:01:00:02,"spark-3.5 / ocp-4.15","C118,C119",Analytics,Data Platform,Fraud Analytics,8
+A10,Data Lake (HDFS/Hive),oshift-master-1,RHEL 9 (OpenShift),10.10.50.53,52:54:00:01:00:03,CDP PvC 7.1,"C120,C121",Analytics/Data,Data Platform,Enterprise Data Lake,9
+A11,SIEM,linux-app-01,Ubuntu 22.04,10.10.60.61,00:16:3e:02:00:01,elastic-8.12,"C122,C123,C159,C151",SecOps,Cyber SecOps,Security Monitoring,9
+A12,IDS/IPS Sensor,pa-ngfw-01,PAN-OS 11.0,10.10.60.62,00:1b:17:aa:aa:01,Threat DB 2025-09,C124,SecOps,Cyber SecOps,Security Monitoring,8
+A13,Bastion / Jump,linux-app-02,Ubuntu 22.04,10.10.70.71,00:16:3e:02:00:02,openssh-9.3p1,"C125,C157",Mgmt,Infra Ops,Admin Access,9
+A14,AD Domain Controller,win-ad-01,Windows Server 2022,10.10.70.72,00:15:5d:01:00:03,KB5035857,"C126,C127",Mgmt,Workplace Eng,Enterprise Auth,10
+A15,DNS/DHCP,linux-app-03,RHEL 9,10.10.70.73,00:16:3e:02:00:03,bind-9.18,C128,Mgmt,Network Ops,Core Services,8
+A16,Email Secure Gateway,linux-app-04,RHEL 9,10.10.10.13,00:16:3e:02:00:04,postfix-3.6,"C129,C156",Internet/DMZ,Workplace Eng,Messaging,6
+A17,Proxy (Forward),linux-app-05,Ubuntu 22.04,10.10.10.14,00:16:3e:02:00:05,squid-5.9,"C130,C158",Internet/DMZ,Network Ops,Web Egress,7
+A18,ERP SaaS Connector,linux-app-06,Ubuntu 22.04,10.10.25.25,00:16:3e:02:00:06,oracle-erp-connector 1.2,"C131,C154",App,Finance IT,Finance Integration,7
+A19,SFTP Gateway,linux-app-07,RHEL 9,10.10.10.15,00:16:3e:02:00:07,openssh-9.3p1,C132,DMZ,Platform Eng,Partner File Ingress,6
+A20,Payments DB,linux-db-01,RHEL 9,10.10.40.42,52:54:00:01:00:04,postgres-14.11,"C133,C160",Data,DBA,Retail Payments,10
+A21,Redis Cache,linux-app-08,Ubuntu 22.04,10.10.30.32,00:16:3e:02:00:08,redis-6.0.16,"C134,C149",App,Platform Eng,Session/Rate,8
+A22,Monitoring (Prometheus),linux-app-09,Ubuntu 22.04,10.10.70.74,00:16:3e:02:00:09,prom-2.52,"C135,C152",Mgmt,SRE,Observability,7
+A23,Kubernetes Control Plane,k8s-node-1,Ubuntu 22.04,10.10.20.21,00:16:3e:01:00:01,k8s-1.28.6,"C136,C137",App,SRE,Orchestration,9
+A24,Kubernetes Worker,k8s-node-2,Ubuntu 22.04,10.10.20.22,00:16:3e:01:00:02,k8s-1.28.6,C138,App,SRE,Orchestration,8
+A25,Kubernetes Worker,k8s-node-3,Ubuntu 22.04,10.10.20.23,00:16:3e:01:00:03,k8s-1.28.6,C139,App,SRE,Orchestration,8
+A26,Backup/NFS,backup-nfs-01,Ubuntu 22.04,10.10.80.81,52:54:00:01:00:05,nfs-utils-2.6,"C140,C153",Backup,Infra Ops,Enterprise Backup,8
+A27,Log Collector,linux-app-01,Ubuntu 22.04,10.10.60.61,00:16:3e:02:00:01,filebeat-8.12,C141,SecOps,Cyber SecOps,Log Ingest,8
+A28,Zookeeper,oshift-master-1,RHEL 9,10.10.50.51,52:54:00:01:00:01,zk-3.9,C142,Analytics,Data Platform,Kafka Control,7
+A29,ETL Orchestrator,linux-app-10,Ubuntu 22.04,10.10.55.55,00:16:3e:02:00:10,airflow-2.9,C143,Analytics/App,Data Platform,Batch Pipelines,7
+A30,ERP SaaS (Oracle),oracle-cloud-erp,Oracle SaaS,203.0.113.10,00:00:00:00:00:30,Managed by Oracle,C144,External SaaS,Finance IT,Finance & GL,8
+A31,PAM (Secrets),linux-app-11,RHEL 9,10.10.70.75,00:16:3e:02:00:11,hashicorp-vault 1.16,C145,Mgmt,Cyber SecOps,Secrets/PAM,9
+A32,Email (M365),m365-saas,SaaS,40.100.0.10,00:00:00:00:00:32,Managed by MS,C146,External SaaS,Workplace Eng,Messaging,7
