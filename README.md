@@ -15,6 +15,11 @@ Anchored in the banking sector, where cybersecurity is operationally and regulat
 
 ---
 
+## Demo Walkthrough
+[Click here to view the demo walkthrough!](https://drive.google.com/file/d/1PB0nDG67UW-PD6TcQX1r6xvFF-4MNc5Z/view?usp=sharing)
+
+---
+
 ## Tech Stack
 - **Frontend:** Next.js + React 
 - **UI Library:** Ant Design v5
