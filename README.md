@@ -164,7 +164,7 @@ These insights support use cases such as audit preparation, budget justification
 
 ### 3. Graph-Based Risk Assessment
 
-The graph-based risk assessment module is inspired by the “VulRG: Multi-level explainable vulnerability patch ranking for complex systems using graphs” framework and focuses on network-aware risk aggregation at both asset and system levels for prioritisation of remediation efforts. 
+The graph-based risk assessment module is inspired by the [VulRG: Multi-level explainable vulnerability patch ranking for complex systems using graphs](https://arxiv.org/abs/2502.11143) framework and focuses on network-aware risk aggregation at both asset and system levels for prioritisation of remediation efforts. 
 
 Key characteristics:
 
